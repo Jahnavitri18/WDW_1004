@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRACTICAL 2</title>
+    <style>
+
+body {
+    border: 3px solid black;
+    min-height: 100vh;
+    box-sizing: border-box;
+    font-family: Arial;
+    text-align: center;
+    background-color: white;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.card {
+    width: 100px;
+    height: 200;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.highlight {
+    width: 150px;
+    height: 320;
+    background-color: lightblue;
+    border: 3px solid black;
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+@media (max-width: 650px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+
+
+<div class="container">
+
+    <div class="card">
+        <h2>Basic</h2>
+        <h3>Rs. 0</h3>
+        <p>1 Project</p>
+    </div>
+
+    <div class="card highlight">
+        <h2>Pro</h2>
+        <h3>Rs. 499</h3>
+        <p>10 Projects</p>
+        <p>Email Support</p>
+    </div>
+
+    <div class="card">
+        <h2>Team</h2>
+        <h3>Rs. 999</h3>
+        <p>Unlimited</p>
+    </div>
+
+</div>
+
+
+
+    
+</body>
+</html>
